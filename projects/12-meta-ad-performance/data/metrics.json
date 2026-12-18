@@ -1,0 +1,57 @@
+{
+  "project": "Meta (Facebook & Instagram) Ad Performance",
+  "rows": 2200,
+  "columns": [
+    "ad_id",
+    "date",
+    "month",
+    "platform",
+    "ad_format",
+    "objective",
+    "age_audience",
+    "country",
+    "spend",
+    "impressions",
+    "clicks",
+    "conversions",
+    "revenue"
+  ],
+  "kpis": [
+    {
+      "label": "Total Ad Spend",
+      "raw": 742542.97,
+      "formatted": "$742.5K",
+      "sub": "Media investment"
+    },
+    {
+      "label": "Attributed Revenue",
+      "raw": 4276460.93,
+      "formatted": "$4.28M",
+      "sub": "Conversion value"
+    },
+    {
+      "label": "ROAS",
+      "raw": 5.7592,
+      "formatted": "5.76",
+      "sub": "Return on ad spend (x)"
+    },
+    {
+      "label": "CTR",
+      "raw": 0.0174,
+      "formatted": "1.7%",
+      "sub": "Clicks / Impressions"
+    },
+    {
+      "label": "Avg CPC",
+      "raw": 0.4611,
+      "formatted": "$0.46",
+      "sub": "Cost per click"
+    }
+  ],
+  "insights": [
+    "Overall ROAS is 5.76x ($4.28M revenue on $742.5K ad spend).",
+    "Blended CTR is 1.74% with average CPC of $0.46.",
+    "Facebook delivers the stronger ROAS; Reels is the top-converting creative format.",
+    "Generated 56,123 conversions across 92.3M impressions."
+  ]
+}

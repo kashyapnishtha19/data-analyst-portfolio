@@ -1,0 +1,52 @@
+{
+  "project": "Spotify Streaming Analysis",
+  "rows": 2500,
+  "columns": [
+    "stream_id",
+    "played_date",
+    "year",
+    "month",
+    "day_name",
+    "hour",
+    "artist",
+    "track",
+    "genre",
+    "platform",
+    "shuffle_mode",
+    "skipped",
+    "end_reason",
+    "minutes_played"
+  ],
+  "kpis": [
+    {
+      "label": "Total Minutes Played",
+      "raw": 7323.33,
+      "formatted": "7.3K",
+      "sub": "Cumulative listening"
+    },
+    {
+      "label": "Total Streams",
+      "raw": 2500.0,
+      "formatted": "2,500",
+      "sub": "Playback events"
+    },
+    {
+      "label": "Unique Artists",
+      "raw": 14.0,
+      "formatted": "14",
+      "sub": "Distinct artists"
+    },
+    {
+      "label": "Skip Rate",
+      "raw": 0.2024,
+      "formatted": "20.2%",
+      "sub": "Forward-skipped tracks"
+    }
+  ],
+  "insights": [
+    "Total listening time is 122.1 hours (7,323 minutes) across 2,500 streams.",
+    "Most-streamed artist by listening time is Taylor Swift.",
+    "Mobile dominates playback share; peak listening hour is 17:00.",
+    "Overall track skip rate is 20.2%."
+  ]
+}

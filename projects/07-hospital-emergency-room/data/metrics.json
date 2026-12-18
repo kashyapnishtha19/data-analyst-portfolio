@@ -1,0 +1,58 @@
+{
+  "project": "Hospital Emergency Room Analysis",
+  "rows": 2800,
+  "columns": [
+    "patient_id",
+    "visit_date",
+    "month",
+    "day_name",
+    "arrival_hour",
+    "gender",
+    "age_group",
+    "race",
+    "department_referral",
+    "admission_status",
+    "is_admitted",
+    "wait_time_min",
+    "seen_within_30m",
+    "satisfaction_score"
+  ],
+  "kpis": [
+    {
+      "label": "Total ER Visits",
+      "raw": 2800.0,
+      "formatted": "2,800",
+      "sub": "Patients recorded"
+    },
+    {
+      "label": "Avg Wait Time (min)",
+      "raw": 36.6193,
+      "formatted": "36.6",
+      "sub": "Target <= 30 min"
+    },
+    {
+      "label": "Seen Within 30 Min",
+      "raw": 0.4275,
+      "formatted": "42.8%",
+      "sub": "SLA timeliness"
+    },
+    {
+      "label": "Admission Rate",
+      "raw": 0.4632,
+      "formatted": "46.3%",
+      "sub": "Admitted patients"
+    },
+    {
+      "label": "Avg Satisfaction",
+      "raw": 7.1712,
+      "formatted": "7.17",
+      "sub": "Scale: 1 to 10"
+    }
+  ],
+  "insights": [
+    "Average ER wait time is 36.6 min; 42.8% of patients were seen within the 30-min SLA.",
+    "Overall admission rate is 46.3% across 2,800 emergency room visits.",
+    "Average patient satisfaction score is 7.17 / 10 (inversely correlated with wait time).",
+    "General Practice receives the most referrals; Cardiology has the longest average wait time."
+  ]
+}

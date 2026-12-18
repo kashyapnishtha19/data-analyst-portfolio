@@ -1,0 +1,59 @@
+{
+  "project": "E-commerce Sales Analysis",
+  "rows": 3000,
+  "columns": [
+    "order_id",
+    "order_date",
+    "month",
+    "customer_id",
+    "region",
+    "channel",
+    "category",
+    "payment_method",
+    "order_status",
+    "is_returned",
+    "quantity",
+    "discount_pct",
+    "revenue",
+    "profit",
+    "rating"
+  ],
+  "kpis": [
+    {
+      "label": "Gross Revenue",
+      "raw": 411840.43,
+      "formatted": "$411.8K",
+      "sub": "Total order value"
+    },
+    {
+      "label": "Net Profit",
+      "raw": 60686.9,
+      "formatted": "$60.7K",
+      "sub": "After returns & discounts"
+    },
+    {
+      "label": "Avg Order Value",
+      "raw": 137.2801,
+      "formatted": "$137.28",
+      "sub": "Revenue per order"
+    },
+    {
+      "label": "Return Rate",
+      "raw": 0.096,
+      "formatted": "9.6%",
+      "sub": "Returned orders %"
+    },
+    {
+      "label": "Avg Rating",
+      "raw": 4.0383,
+      "formatted": "4.04",
+      "sub": "Out of 5.0 stars"
+    }
+  ],
+  "insights": [
+    "Generated $411.8K gross revenue across 3,000 orders from 1,102 unique shoppers.",
+    "Mobile App drives the highest sales volume; Electronics leads category revenue.",
+    "Overall return rate is 9.6% — Fashion records the highest return rate.",
+    "Average customer rating is 4.04 / 5 stars."
+  ]
+}

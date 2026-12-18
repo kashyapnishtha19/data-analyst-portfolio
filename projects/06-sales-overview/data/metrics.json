@@ -1,0 +1,52 @@
+{
+  "project": "Sales Overview Dashboard",
+  "rows": 2800,
+  "columns": [
+    "order_id",
+    "order_date",
+    "year",
+    "month",
+    "region",
+    "state",
+    "segment",
+    "ship_mode",
+    "category",
+    "sub_category",
+    "quantity",
+    "discount",
+    "sales",
+    "profit"
+  ],
+  "kpis": [
+    {
+      "label": "Total Sales",
+      "raw": 1920326.97,
+      "formatted": "$1.92M",
+      "sub": "Gross revenue"
+    },
+    {
+      "label": "Total Profit",
+      "raw": 193266.15,
+      "formatted": "$193.3K",
+      "sub": "Net contribution"
+    },
+    {
+      "label": "Profit Margin",
+      "raw": 0.1006,
+      "formatted": "10.1%",
+      "sub": "Profit / Sales"
+    },
+    {
+      "label": "Units Sold",
+      "raw": 7835.0,
+      "formatted": "7,835",
+      "sub": "Items shipped"
+    }
+  ],
+  "insights": [
+    "Total revenue is $1.92M with $193.3K net profit (10.1% margin).",
+    "West leads regional sales; Technology delivers the highest absolute profit.",
+    "469 discounted orders (16.8%) resulted in negative profit margins.",
+    "Average order discount is 9.2%."
+  ]
+}

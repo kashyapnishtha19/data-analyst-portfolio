@@ -1,0 +1,59 @@
+{
+  "project": "IPL Analysis (2008–2026)",
+  "rows": 1210,
+  "columns": [
+    "match_id",
+    "season",
+    "venue",
+    "team_1",
+    "team_2",
+    "toss_winner",
+    "toss_decision",
+    "winner",
+    "toss_match_same",
+    "win_by_chase",
+    "total_runs",
+    "first_innings_runs",
+    "sixes",
+    "fours",
+    "player_of_match"
+  ],
+  "kpis": [
+    {
+      "label": "Total Matches",
+      "raw": 1210.0,
+      "formatted": "1,210",
+      "sub": "2008–2026 seasons"
+    },
+    {
+      "label": "Total Runs",
+      "raw": 440723.0,
+      "formatted": "440.7K",
+      "sub": "Combined innings"
+    },
+    {
+      "label": "Total Sixes",
+      "raw": 19902.0,
+      "formatted": "19.9K",
+      "sub": "Maximums hit"
+    },
+    {
+      "label": "Chase Win %",
+      "raw": 0.5273,
+      "formatted": "52.7%",
+      "sub": "Batting second wins"
+    },
+    {
+      "label": "Toss Advantage %",
+      "raw": 0.5438,
+      "formatted": "54.4%",
+      "sub": "Toss & match winner"
+    }
+  ],
+  "insights": [
+    "Simulated 1,210 IPL matches across 2008–2026 (19 seasons) — average 1st innings score: 185.5.",
+    "Most successful franchise in this dataset: RCB with 158 wins.",
+    "Chasing teams won 52.7% of matches; toss winners won the match 54.4% of the time.",
+    "Boundary production totaled 19,902 sixes and 36,164 fours."
+  ]
+}

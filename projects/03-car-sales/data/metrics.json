@@ -1,0 +1,51 @@
+{
+  "project": "Car Sales Analysis",
+  "rows": 2600,
+  "columns": [
+    "car_id",
+    "sale_date",
+    "year",
+    "month",
+    "dealer_region",
+    "company",
+    "model",
+    "body_style",
+    "transmission",
+    "color",
+    "customer_income",
+    "price"
+  ],
+  "kpis": [
+    {
+      "label": "Total Sales",
+      "raw": 94874300.0,
+      "formatted": "$94.87M",
+      "sub": "Gross vehicle revenue"
+    },
+    {
+      "label": "Cars Sold",
+      "raw": 2600.0,
+      "formatted": "2,600",
+      "sub": "Total units delivered"
+    },
+    {
+      "label": "Average Price",
+      "raw": 36490.1154,
+      "formatted": "$36.5K",
+      "sub": "Per vehicle sold"
+    },
+    {
+      "label": "Avg Buyer Income",
+      "raw": 76548.1785,
+      "formatted": "$76.5K",
+      "sub": "Customer profile"
+    }
+  ],
+  "insights": [
+    "Total automotive sales reached $94.87M across 2,600 vehicles sold.",
+    "Average selling price is $36,490 per unit.",
+    "Ford leads brand revenue; SUV is the highest-grossing body style.",
+    "West is the strongest dealer region by total sales value.",
+    "Automatic transmission represents 74.3% of all vehicle deliveries."
+  ]
+}

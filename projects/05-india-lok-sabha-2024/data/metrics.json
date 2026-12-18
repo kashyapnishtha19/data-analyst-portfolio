@@ -1,0 +1,51 @@
+{
+  "project": "India Lok Sabha Result Analysis 2024",
+  "rows": 543,
+  "columns": [
+    "constituency_no",
+    "constituency",
+    "state",
+    "winning_party",
+    "alliance",
+    "total_electors",
+    "total_votes",
+    "turnout_pct",
+    "winner_votes",
+    "runner_up_votes",
+    "margin_votes",
+    "nota_votes",
+    "win_flag"
+  ],
+  "kpis": [
+    {
+      "label": "Total Seats",
+      "raw": 543.0,
+      "formatted": "543",
+      "sub": "Constituencies analyzed"
+    },
+    {
+      "label": "Total Votes Polled",
+      "raw": 633338114.0,
+      "formatted": "633.34M",
+      "sub": "Simulated valid votes"
+    },
+    {
+      "label": "Avg Turnout %",
+      "raw": 65.7944,
+      "formatted": "65.8%",
+      "sub": "Voter participation"
+    },
+    {
+      "label": "Avg Winning Margin",
+      "raw": 109752.1142,
+      "formatted": "109.8K",
+      "sub": "Votes over runner-up"
+    }
+  ],
+  "insights": [
+    "All 543 constituencies modeled: NDA 293 seats, I.N.D.I.A 234 seats, Others 16 seats (synthetic vote-level stats).",
+    "Single largest party is BJP with 240 seats.",
+    "Simulated average voter turnout across constituencies is 65.8%.",
+    "63 constituencies were decided by a narrow margin under 15,000 votes."
+  ]
+}

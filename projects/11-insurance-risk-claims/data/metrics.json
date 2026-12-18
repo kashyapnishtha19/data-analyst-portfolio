@@ -1,0 +1,57 @@
+{
+  "project": "Insurance Risk & Claims Analysis",
+  "rows": 2500,
+  "columns": [
+    "policy_id",
+    "policy_date",
+    "month",
+    "policy_type",
+    "region",
+    "age_band",
+    "risk_tier",
+    "claim_filed",
+    "claim_status",
+    "fraud_flag",
+    "annual_premium",
+    "claim_amount",
+    "claim_paid"
+  ],
+  "kpis": [
+    {
+      "label": "Total Policies",
+      "raw": 2500.0,
+      "formatted": "2,500",
+      "sub": "Active policies"
+    },
+    {
+      "label": "Total Premiums",
+      "raw": 5306375.55,
+      "formatted": "$5.31M",
+      "sub": "Written premium"
+    },
+    {
+      "label": "Claims Paid",
+      "raw": 3491231.89,
+      "formatted": "$3.49M",
+      "sub": "Approved payouts"
+    },
+    {
+      "label": "Loss Ratio",
+      "raw": 0.6579,
+      "formatted": "65.8%",
+      "sub": "Claims Paid / Premium"
+    },
+    {
+      "label": "Claim Frequency",
+      "raw": 0.2504,
+      "formatted": "25.0%",
+      "sub": "Policies with claims"
+    }
+  ],
+  "insights": [
+    "Overall portfolio Loss Ratio is 65.8% ($3.49M paid vs $5.31M premiums).",
+    "Claim frequency across policies is 25.0%.",
+    "Health insurance exhibits the highest loss ratio among policy lines.",
+    "20 suspicious claims were flagged for fraud investigation."
+  ]
+}

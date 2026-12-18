@@ -1,0 +1,51 @@
+{
+  "project": "Pizza Sales Analysis",
+  "rows": 2800,
+  "columns": [
+    "pizza_id",
+    "order_id",
+    "order_date",
+    "month",
+    "day_name",
+    "order_hour",
+    "pizza_name",
+    "pizza_category",
+    "pizza_size",
+    "quantity",
+    "unit_price",
+    "total_price"
+  ],
+  "kpis": [
+    {
+      "label": "Total Revenue",
+      "raw": 67626.0,
+      "formatted": "$67.6K",
+      "sub": "Gross pizza sales"
+    },
+    {
+      "label": "Average Order Value",
+      "raw": 54.8467,
+      "formatted": "$54.85",
+      "sub": "Revenue per distinct order"
+    },
+    {
+      "label": "Total Pizzas Sold",
+      "raw": 4064.0,
+      "formatted": "4,064",
+      "sub": "Sum of unit quantities"
+    },
+    {
+      "label": "Total Orders",
+      "raw": 1233.0,
+      "formatted": "1,233",
+      "sub": "Distinct order IDs"
+    }
+  ],
+  "insights": [
+    "Average Order Value (AOV) is $54.85 across 1,233 unique orders.",
+    "Chicken leads revenue at 28.5% of total sales.",
+    "Size 'L' generates the largest share of pizza revenue.",
+    "Best-selling menu item by revenue is California Chicken Pizza.",
+    "Peak ordering hour is 13:00; busiest weekday is Tue."
+  ]
+}

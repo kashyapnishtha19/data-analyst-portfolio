@@ -1,0 +1,68 @@
+{
+  "project": "Bank Loan Analysis",
+  "rows": 3000,
+  "columns": [
+    "loan_id",
+    "issue_date",
+    "month",
+    "state",
+    "purpose",
+    "home_ownership",
+    "term",
+    "grade",
+    "emp_length",
+    "loan_status",
+    "loan_quality",
+    "is_good_loan",
+    "loan_amount",
+    "total_payment",
+    "int_rate",
+    "dti",
+    "annual_income"
+  ],
+  "kpis": [
+    {
+      "label": "Total Applications",
+      "raw": 3000.0,
+      "formatted": "3,000",
+      "sub": "Loan records"
+    },
+    {
+      "label": "Total Funded Amount",
+      "raw": 38834800.0,
+      "formatted": "$38.83M",
+      "sub": "Capital disbursed"
+    },
+    {
+      "label": "Total Amount Received",
+      "raw": 42623466.16,
+      "formatted": "$42.62M",
+      "sub": "Repayments collected"
+    },
+    {
+      "label": "Good Loan Rate",
+      "raw": 0.874,
+      "formatted": "87.4%",
+      "sub": "Fully Paid + Current"
+    },
+    {
+      "label": "Avg Interest Rate",
+      "raw": 12.6827,
+      "formatted": "12.7%",
+      "sub": "Across filtered loans"
+    },
+    {
+      "label": "Avg DTI",
+      "raw": 13.3938,
+      "formatted": "13.4%",
+      "sub": "Debt-to-income ratio"
+    }
+  ],
+  "insights": [
+    "Good loans account for 87.4% of applications; bad (charged-off) loans represent 12.6%.",
+    "Total funded amount is $38.83M vs. $42.62M received back.",
+    "'Debt Consolidation' is the top borrowing purpose, and CA leads funded volume by state.",
+    "Credit Grade G carries the highest charge-off rate at 33.9%.",
+    "Portfolio average interest rate is 12.68% with average DTI of 13.39%."
+  ]
+}

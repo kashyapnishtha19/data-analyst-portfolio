@@ -1,0 +1,49 @@
+{
+  "project": "Coffee Shop Sales Analysis",
+  "rows": 3000,
+  "columns": [
+    "transaction_id",
+    "transaction_date",
+    "month",
+    "day_name",
+    "hour",
+    "store_location",
+    "product_category",
+    "product_type",
+    "unit_price",
+    "transaction_qty",
+    "total_bill"
+  ],
+  "kpis": [
+    {
+      "label": "Total Sales",
+      "raw": 18294.0,
+      "formatted": "$18.3K",
+      "sub": "Gross cafe revenue"
+    },
+    {
+      "label": "Total Orders",
+      "raw": 3000.0,
+      "formatted": "3,000",
+      "sub": "Receipts processed"
+    },
+    {
+      "label": "Total Quantity",
+      "raw": 4151.0,
+      "formatted": "4,151",
+      "sub": "Units sold"
+    },
+    {
+      "label": "Avg Ticket Size",
+      "raw": 6.098,
+      "formatted": "$6.10",
+      "sub": "Spend per receipt"
+    }
+  ],
+  "insights": [
+    "Generated $18,294.00 across 3,000 transactions (4,151 items sold).",
+    "Lower Manhattan is the top-performing store location.",
+    "Morning rush peaks at 8:00; busiest weekday by revenue is Sat.",
+    "Coffee Beans drives the largest revenue share among product categories."
+  ]
+}

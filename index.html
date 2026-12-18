@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Analyst Portfolio — 12 End-to-End Projects</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body data-theme="dark">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">DA</div>
+      <div>
+        <h1>Data Analyst Portfolio Hub</h1>
+        <div class="sub">12 End-to-End Analytics Projects &bull; SQL, Excel, Power BI / DAX, Tableau &amp; Python</div>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <a class="btn" href="README.md">Portfolio README</a>
+      <button class="btn" id="themeToggle" type="button">Light Mode</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>12 Complete Portfolio Projects</h2>
+    <p>
+      Interactive, offline-ready dashboards built from clean synthetic sample datasets modeled on the
+      <em>Data Tutorials</em> YouTube course series. Each project includes a live cross-filtering dashboard,
+      formatted Excel workbook with charts, SQLite-verified SQL queries, Python EDA script, and Power BI DAX / Tableau formulas.
+    </p>
+    <div class="hub-stats">
+      <span class="pill">Projects: <strong>12</strong></span>
+      <span class="pill">Total Sample Rows: <strong>28,953</strong></span>
+      <span class="pill">Verified SQL Queries: <strong>65</strong></span>
+      <span class="pill">Excel Workbooks: <strong>12 (.xlsx)</strong></span>
+      <span class="pill">Domains: <strong>11</strong></span>
+    </div>
+  </section>
+
+  <main class="container" style="padding-top:6px">
+    <div class="hub-filters">
+      <input class="search-input" id="hubSearch" type="text" placeholder="Search projects, domains, or tools..." />
+      <button class="filter-chip active" data-domain="ALL">All Domains (12)</button>
+      <button class="filter-chip" data-domain="Automotive & Retail">Automotive & Retail</button><button class="filter-chip" data-domain="Digital Marketing">Digital Marketing</button><button class="filter-chip" data-domain="E-commerce & D2C">E-commerce & D2C</button><button class="filter-chip" data-domain="Executive Retail BI">Executive Retail BI</button><button class="filter-chip" data-domain="Finance & Banking">Finance & Banking</button><button class="filter-chip" data-domain="Healthcare">Healthcare</button><button class="filter-chip" data-domain="Insurance & Risk">Insurance & Risk</button><button class="filter-chip" data-domain="Media & Entertainment">Media & Entertainment</button><button class="filter-chip" data-domain="Public Sector & Politics">Public Sector & Politics</button><button class="filter-chip" data-domain="Retail & F&B">Retail & F&B</button><button class="filter-chip" data-domain="Sports Analytics">Sports Analytics</button>
+    </div>
+    <div class="hub-grid" id="hubGrid"></div>
+  </main>
+
+  <footer class="footer">
+    All datasets are realistic synthetic sample data generated for portfolio demonstration &bull; Works 100% offline in any modern browser.
+  </footer>
+
+  <script src="assets/dashboard_engine.js"></script>
+  <script>
+    initThemeToggle('themeToggle');
+    const PROJECTS = [{"num": 1, "slug": "01-pizza-sales", "title": "Pizza Sales Analysis", "domain": "Retail & F&B", "badge": "01", "accent": "#f97316", "tools": ["SQL", "Excel", "Power BI", "Tableau", "Python"], "description": "End-to-end restaurant sales analysis covering KPI tracking, peak-hour demand, category and size revenue mix, and best/worst-selling pizzas.", "rows": 2800, "sql_queries": 8, "kpis": [{"label": "Total Revenue", "raw": 67626.0, "formatted": "$67.6K", "sub": "Gross pizza sales"}, {"label": "Average Order Value", "raw": 54.8467, "formatted": "$54.85", "sub": "Revenue per distinct order"}], "all_kpis": [{"label": "Total Revenue", "raw": 67626.0, "formatted": "$67.6K", "sub": "Gross pizza sales"}, {"label": "Average Order Value", "raw": 54.8467, "formatted": "$54.85", "sub": "Revenue per distinct order"}, {"label": "Total Pizzas Sold", "raw": 4064.0, "formatted": "4,064", "sub": "Sum of unit quantities"}, {"label": "Total Orders", "raw": 1233.0, "formatted": "1,233", "sub": "Distinct order IDs"}]}, {"num": 2, "slug": "02-bank-loan", "title": "Bank Loan Analysis", "domain": "Finance & Banking", "badge": "02", "accent": "#10b981", "tools": ["SQL", "Excel", "Power BI", "Tableau", "Python"], "description": "Financial lending portfolio dashboard monitoring loan applications, funded vs. received capital, Good vs. Bad loan health, DTI, and interest rates.", "rows": 3000, "sql_queries": 7, "kpis": [{"label": "Total Applications", "raw": 3000.0, "formatted": "3,000", "sub": "Loan records"}, {"label": "Total Funded Amount", "raw": 38834800.0, "formatted": "$38.83M", "sub": "Capital disbursed"}], "all_kpis": [{"label": "Total Applications", "raw": 3000.0, "formatted": "3,000", "sub": "Loan records"}, {"label": "Total Funded Amount", "raw": 38834800.0, "formatted": "$38.83M", "sub": "Capital disbursed"}, {"label": "Total Amount Received", "raw": 42623466.16, "formatted": "$42.62M", "sub": "Repayments collected"}, {"label": "Good Loan Rate", "raw": 0.874, "formatted": "87.4%", "sub": "Fully Paid + Current"}, {"label": "Avg Interest Rate", "raw": 12.6827, "formatted": "12.7%", "sub": "Across filtered loans"}, {"label": "Avg DTI", "raw": 13.3938, "formatted": "13.4%", "sub": "Debt-to-income ratio"}]}, {"num": 3, "slug": "03-car-sales", "title": "Car Sales Analysis", "domain": "Automotive & Retail", "badge": "03", "accent": "#38bdf8", "tools": ["Power BI", "DAX", "SQL", "Excel", "Python"], "description": "Dealership sales performance dashboard tracking total revenue, average car price, units sold, body-style mix, dealer regions, and YoY monthly trends.", "rows": 2600, "sql_queries": 6, "kpis": [{"label": "Total Sales", "raw": 94874300.0, "formatted": "$94.87M", "sub": "Gross vehicle revenue"}, {"label": "Cars Sold", "raw": 2600.0, "formatted": "2,600", "sub": "Total units delivered"}], "all_kpis": [{"label": "Total Sales", "raw": 94874300.0, "formatted": "$94.87M", "sub": "Gross vehicle revenue"}, {"label": "Cars Sold", "raw": 2600.0, "formatted": "2,600", "sub": "Total units delivered"}, {"label": "Average Price", "raw": 36490.1154, "formatted": "$36.5K", "sub": "Per vehicle sold"}, {"label": "Avg Buyer Income", "raw": 76548.1785, "formatted": "$76.5K", "sub": "Customer profile"}]}, {"num": 4, "slug": "04-coffee-shop-sales", "title": "Coffee Shop Sales Analysis", "domain": "Retail & F&B", "badge": "04", "accent": "#d97706", "tools": ["MySQL", "Power BI", "Excel", "Python"], "description": "Multi-store cafe analytics covering peak rush hours, weekday patterns, store location revenue, and product category performance (H1 2025).", "rows": 3000, "sql_queries": 6, "kpis": [{"label": "Total Sales", "raw": 18294.0, "formatted": "$18.3K", "sub": "Gross cafe revenue"}, {"label": "Total Orders", "raw": 3000.0, "formatted": "3,000", "sub": "Receipts processed"}], "all_kpis": [{"label": "Total Sales", "raw": 18294.0, "formatted": "$18.3K", "sub": "Gross cafe revenue"}, {"label": "Total Orders", "raw": 3000.0, "formatted": "3,000", "sub": "Receipts processed"}, {"label": "Total Quantity", "raw": 4151.0, "formatted": "4,151", "sub": "Units sold"}, {"label": "Avg Ticket Size", "raw": 6.098, "formatted": "$6.10", "sub": "Spend per receipt"}]}, {"num": 5, "slug": "05-india-lok-sabha-2024", "title": "India Lok Sabha Result Analysis 2024", "domain": "Public Sector & Politics", "badge": "05", "accent": "#6366f1", "tools": ["SQL", "PostgreSQL", "Excel", "Python"], "description": "Constituency-level election analytics across 543 seats analyzing alliance totals, party seat share, winning margins, turnout, and state-wise outcomes. (Note: seat totals reflect 2024 results; vote/turnout figures are synthetic demo data.)", "rows": 543, "sql_queries": 6, "kpis": [{"label": "Total Seats", "raw": 543.0, "formatted": "543", "sub": "Constituencies analyzed"}, {"label": "Total Votes Polled", "raw": 633338114.0, "formatted": "633.34M", "sub": "Simulated valid votes"}], "all_kpis": [{"label": "Total Seats", "raw": 543.0, "formatted": "543", "sub": "Constituencies analyzed"}, {"label": "Total Votes Polled", "raw": 633338114.0, "formatted": "633.34M", "sub": "Simulated valid votes"}, {"label": "Avg Turnout %", "raw": 65.7944, "formatted": "65.8%", "sub": "Voter participation"}, {"label": "Avg Winning Margin", "raw": 109752.1142, "formatted": "109.8K", "sub": "Votes over runner-up"}]}, {"num": 6, "slug": "06-sales-overview", "title": "Sales Overview Dashboard", "domain": "Executive Retail BI", "badge": "06", "accent": "#0ea5e9", "tools": ["Power BI", "SQL", "Excel", "Tableau", "Python"], "description": "Executive US regional sales & profitability dashboard tracking revenue, profit margin, discounts, customer segments, shipping modes, and category mix.", "rows": 2800, "sql_queries": 5, "kpis": [{"label": "Total Sales", "raw": 1920326.97, "formatted": "$1.92M", "sub": "Gross revenue"}, {"label": "Total Profit", "raw": 193266.15, "formatted": "$193.3K", "sub": "Net contribution"}], "all_kpis": [{"label": "Total Sales", "raw": 1920326.97, "formatted": "$1.92M", "sub": "Gross revenue"}, {"label": "Total Profit", "raw": 193266.15, "formatted": "$193.3K", "sub": "Net contribution"}, {"label": "Profit Margin", "raw": 0.1006, "formatted": "10.1%", "sub": "Profit / Sales"}, {"label": "Units Sold", "raw": 7835.0, "formatted": "7,835", "sub": "Items shipped"}]}, {"num": 7, "slug": "07-hospital-emergency-room", "title": "Hospital Emergency Room Analysis", "domain": "Healthcare", "badge": "07", "accent": "#14b8a6", "tools": ["Power BI", "DAX", "Excel", "SQL", "Python"], "description": "Healthcare operations dashboard monitoring ER patient flow, wait times, 30-minute SLA timeliness, admission rates, demographics, and satisfaction scores.", "rows": 2800, "sql_queries": 5, "kpis": [{"label": "Total ER Visits", "raw": 2800.0, "formatted": "2,800", "sub": "Patients recorded"}, {"label": "Avg Wait Time (min)", "raw": 36.6193, "formatted": "36.6", "sub": "Target <= 30 min"}], "all_kpis": [{"label": "Total ER Visits", "raw": 2800.0, "formatted": "2,800", "sub": "Patients recorded"}, {"label": "Avg Wait Time (min)", "raw": 36.6193, "formatted": "36.6", "sub": "Target <= 30 min"}, {"label": "Seen Within 30 Min", "raw": 0.4275, "formatted": "42.8%", "sub": "SLA timeliness"}, {"label": "Admission Rate", "raw": 0.4632, "formatted": "46.3%", "sub": "Admitted patients"}, {"label": "Avg Satisfaction", "raw": 7.1712, "formatted": "7.17", "sub": "Scale: 1 to 10"}]}, {"num": 8, "slug": "08-spotify-analysis", "title": "Spotify Streaming Analysis", "domain": "Media & Entertainment", "badge": "08", "accent": "#22c55e", "tools": ["Power BI", "Advanced DAX", "SQL", "Python"], "description": "Personal & product streaming analytics covering listening minutes, top artists, genre mix, hourly/daily habits, platform split, and skip rates.", "rows": 2500, "sql_queries": 5, "kpis": [{"label": "Total Minutes Played", "raw": 7323.33, "formatted": "7.3K", "sub": "Cumulative listening"}, {"label": "Total Streams", "raw": 2500.0, "formatted": "2,500", "sub": "Playback events"}], "all_kpis": [{"label": "Total Minutes Played", "raw": 7323.33, "formatted": "7.3K", "sub": "Cumulative listening"}, {"label": "Total Streams", "raw": 2500.0, "formatted": "2,500", "sub": "Playback events"}, {"label": "Unique Artists", "raw": 14.0, "formatted": "14", "sub": "Distinct artists"}, {"label": "Skip Rate", "raw": 0.2024, "formatted": "20.2%", "sub": "Forward-skipped tracks"}]}, {"num": 9, "slug": "09-ipl-analysis", "title": "IPL Analysis (2008–2026)", "domain": "Sports Analytics", "badge": "09", "accent": "#8b5cf6", "tools": ["Power BI", "SQL", "Python", "Excel"], "description": "Combined 2008–2026 IPL cricket analytics covering franchise wins, season scoring trends, toss impact, chasing advantage, venues, and boundary hitters. (Synthetic match-level simulation.)", "rows": 1210, "sql_queries": 5, "kpis": [{"label": "Total Matches", "raw": 1210.0, "formatted": "1,210", "sub": "2008–2026 seasons"}, {"label": "Total Runs", "raw": 440723.0, "formatted": "440.7K", "sub": "Combined innings"}], "all_kpis": [{"label": "Total Matches", "raw": 1210.0, "formatted": "1,210", "sub": "2008–2026 seasons"}, {"label": "Total Runs", "raw": 440723.0, "formatted": "440.7K", "sub": "Combined innings"}, {"label": "Total Sixes", "raw": 19902.0, "formatted": "19.9K", "sub": "Maximums hit"}, {"label": "Chase Win %", "raw": 0.5273, "formatted": "52.7%", "sub": "Batting second wins"}, {"label": "Toss Advantage %", "raw": 0.5438, "formatted": "54.4%", "sub": "Toss & match winner"}]}, {"num": 10, "slug": "10-ecommerce-sales", "title": "E-commerce Sales Analysis", "domain": "E-commerce & D2C", "badge": "10", "accent": "#ec4899", "tools": ["Power BI", "SQL", "Excel", "Python"], "description": "Online store analytics tracking gross revenue, net profit, AOV, return rates, payment method adoption, shopping channels, and customer ratings.", "rows": 3000, "sql_queries": 4, "kpis": [{"label": "Gross Revenue", "raw": 411840.43, "formatted": "$411.8K", "sub": "Total order value"}, {"label": "Net Profit", "raw": 60686.9, "formatted": "$60.7K", "sub": "After returns & discounts"}], "all_kpis": [{"label": "Gross Revenue", "raw": 411840.43, "formatted": "$411.8K", "sub": "Total order value"}, {"label": "Net Profit", "raw": 60686.9, "formatted": "$60.7K", "sub": "After returns & discounts"}, {"label": "Avg Order Value", "raw": 137.2801, "formatted": "$137.28", "sub": "Revenue per order"}, {"label": "Return Rate", "raw": 0.096, "formatted": "9.6%", "sub": "Returned orders %"}, {"label": "Avg Rating", "raw": 4.0383, "formatted": "4.04", "sub": "Out of 5.0 stars"}]}, {"num": 11, "slug": "11-insurance-risk-claims", "title": "Insurance Risk & Claims Analysis", "domain": "Insurance & Risk", "badge": "11", "accent": "#ef4444", "tools": ["Power BI", "SQL", "Excel", "Python"], "description": "Underwriting and actuarial dashboard evaluating premiums collected, approved claim payouts, loss ratios, risk tiers, claim frequency, and fraud flags.", "rows": 2500, "sql_queries": 4, "kpis": [{"label": "Total Policies", "raw": 2500.0, "formatted": "2,500", "sub": "Active policies"}, {"label": "Total Premiums", "raw": 5306375.55, "formatted": "$5.31M", "sub": "Written premium"}], "all_kpis": [{"label": "Total Policies", "raw": 2500.0, "formatted": "2,500", "sub": "Active policies"}, {"label": "Total Premiums", "raw": 5306375.55, "formatted": "$5.31M", "sub": "Written premium"}, {"label": "Claims Paid", "raw": 3491231.89, "formatted": "$3.49M", "sub": "Approved payouts"}, {"label": "Loss Ratio", "raw": 0.6579, "formatted": "65.8%", "sub": "Claims Paid / Premium"}, {"label": "Claim Frequency", "raw": 0.2504, "formatted": "25.0%", "sub": "Policies with claims"}]}, {"num": 12, "slug": "12-meta-ad-performance", "title": "Meta (Facebook & Instagram) Ad Performance", "domain": "Digital Marketing", "badge": "12", "accent": "#2563eb", "tools": ["Power BI", "SQL", "Excel", "Python"], "description": "Paid social marketing dashboard tracking Meta ad spend, impressions, clicks, CTR, CPC, conversions, attributed revenue, and ROAS across Facebook and Instagram.", "rows": 2200, "sql_queries": 4, "kpis": [{"label": "Total Ad Spend", "raw": 742542.97, "formatted": "$742.5K", "sub": "Media investment"}, {"label": "Attributed Revenue", "raw": 4276460.93, "formatted": "$4.28M", "sub": "Conversion value"}], "all_kpis": [{"label": "Total Ad Spend", "raw": 742542.97, "formatted": "$742.5K", "sub": "Media investment"}, {"label": "Attributed Revenue", "raw": 4276460.93, "formatted": "$4.28M", "sub": "Conversion value"}, {"label": "ROAS", "raw": 5.7592, "formatted": "5.76", "sub": "Return on ad spend (x)"}, {"label": "CTR", "raw": 0.0174, "formatted": "1.7%", "sub": "Clicks / Impressions"}, {"label": "Avg CPC", "raw": 0.4611, "formatted": "$0.46", "sub": "Cost per click"}]}];
+    let activeDomain = 'ALL';
+    let query = '';
+    const grid = document.getElementById('hubGrid');
+
+    function render() {
+      const filtered = PROJECTS.filter(p => {
+        if (activeDomain !== 'ALL' && p.domain !== activeDomain) return false;
+        if (!query) return true;
+        const hay = `${p.title} ${p.domain} ${p.description} ${p.tools.join(' ')}`.toLowerCase();
+        return hay.includes(query);
+      });
+      grid.innerHTML = '';
+      if (!filtered.length) {
+        grid.innerHTML = '<div class="empty-state">No projects match your search.</div>';
+        return;
+      }
+      filtered.forEach(p => {
+        const card = document.createElement('article');
+        card.className = 'project-card';
+        card.style.setProperty('--p-accent', p.accent);
+        card.innerHTML = `
+          <div class="p-head">
+            <span class="p-num">Project ${String(p.num).padStart(2, '0')}</span>
+            <span class="p-domain">${p.domain}</span>
+          </div>
+          <h3>${p.title}</h3>
+          <p>${p.description}</p>
+          <div class="p-kpis">
+            ${p.kpis.map(k => `
+              <div>
+                <div class="p-kpi-lbl">${k.label}</div>
+                <div class="p-kpi-val">${k.formatted}</div>
+              </div>
+            `).join('')}
+          </div>
+          <div class="tags">${p.tools.map(t => `<span class="tag">${t}</span>`).join('')}</div>
+          <div class="p-actions">
+            <a class="btn btn-primary" href="projects/${p.slug}/dashboard.html">Open Dashboard</a>
+            <a class="btn" href="projects/${p.slug}/workbook.xlsx">Excel</a>
+            <a class="btn" href="projects/${p.slug}/sql/analysis_queries.sql">SQL (${p.sql_queries})</a>
+            <a class="btn" href="projects/${p.slug}/README.md">README</a>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    document.getElementById('hubSearch').addEventListener('input', e => {
+      query = e.target.value.trim().toLowerCase();
+      render();
+    });
+    document.querySelectorAll('.filter-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeDomain = btn.dataset.domain;
+        render();
+      });
+    });
+    render();
+  </script>
+</body>
+</html>
